@@ -1,0 +1,266 @@
+/* Brand tokens. The accent stays forest green across every page.
+   Both themes share the same spacing and corner radius system. */
+:root {
+  font-family: "Manrope Variable", sans-serif;
+  color: #172923;
+  background: #f6f7f3;
+  --paper: #f6f7f3;
+  --surface: #fff;
+  --ink: #172923;
+  --muted: #58665f;
+  --accent: #246649;
+  --accent-hover: #194d36;
+  --accent-text: #246649;
+  --on-accent: #fff;
+  --soft: #e8f0e7;
+  --line: #dce3da;
+  --field: #c8d3c8;
+  --error: #a73336;
+  --error-bg: #fcebed;
+  --warn: #795012;
+  --warn-bg: #fff1d9;
+  --radius: 16px;
+  --shadow: 0 14px 40px #203c2410;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  color: #edf5ec;
+  background: #131f1a;
+  --paper: #131f1a;
+  --surface: #1d2b24;
+  --ink: #edf5ec;
+  --muted: #b7c8bb;
+  --accent: #9bddaa;
+  --accent-hover: #b5ebbf;
+  --accent-text: #a8e5b5;
+  --on-accent: #142c1c;
+  --soft: #273c2e;
+  --line: #384d40;
+  --field: #52695a;
+  --error: #ffb4b6;
+  --error-bg: #47282d;
+  --warn: #f6d292;
+  --warn-bg: #473c25;
+  --shadow: 0 12px 35px #0003;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 95px;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+}
+#root {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+.app-main {
+  flex: 1;
+  animation: page-in 380ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(9px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+h1,
+h2,
+h3,
+.wordmark {
+  font-family: "Outfit Variable", sans-serif;
+}
+h1,
+h2,
+h3 {
+  font-weight: 650;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+h1 {
+  font-size: clamp(2.4rem, 4.3vw, 3.5rem);
+}
+h2 {
+  font-size: clamp(1.7rem, 2.8vw, 2.25rem);
+}
+h3 {
+  font-size: 1.25rem;
+}
+p,
+li {
+  color: var(--muted);
+  line-height: 1.65;
+}
+a {
+  color: var(--accent-text);
+  text-decoration: none;
+  font-weight: 740;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  font-weight: 750;
+}
+button:disabled,
+input:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+a {
+  transition:
+    color 0.2s,
+    background 0.2s,
+    border-color 0.2s,
+    box-shadow 0.2s,
+    transform 0.2s;
+}
+:focus-visible {
+  outline: 3px solid var(--accent-text);
+  outline-offset: 4px;
+}
+svg {
+  flex: none;
+  vertical-align: middle;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+.shell {
+  width: min(1280px, 92%);
+  margin-inline: auto;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 12px 20px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.primary,
+a.button:not(.secondary) {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+.primary:hover,
+a.button:not(.secondary):hover {
+  background: var(--accent-hover);
+  box-shadow: 0 5px 18px #37604420;
+  transform: translateY(-2px);
+}
+.secondary {
+  color: var(--accent-text);
+  border-color: var(--field);
+  background: var(--surface);
+}
+.secondary:hover {
+  background: var(--soft);
+  border-color: var(--accent);
+}
+button:active,
+.button:active {
+  transform: scale(0.98);
+}
+.full {
+  width: 100%;
+}
+.compact {
+  min-height: 40px;
+  padding: 9px 14px;
+  font-size: 0.85rem;
+}
+.icon-button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink);
+}
+.icon-button:hover {
+  background: var(--soft);
+  color: var(--accent-text);
+}
+.text-button {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  color: var(--accent-text);
+  font-weight: 750;
+}
+.text-button:hover {
+  text-decoration: underline;
+}
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.muted {
+  color: var(--muted);
+}
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -70px;
+  background: var(--surface);
+  padding: 10px;
+  z-index: 20;
+}
+.skip-link:focus {
+  top: 8px;
+}
+
+.item-card,
+.panel,
+.empty-state,
+.skeleton-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: var(--radius);
+}

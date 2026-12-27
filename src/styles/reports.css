@@ -1,0 +1,228 @@
+/* Item details, report management and profile */
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  gap: clamp(25px, 4vw, 58px);
+  align-items: start;
+}
+.detail-photo {
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--soft);
+  aspect-ratio: 1;
+}
+.detail-photo .item-photo {
+  object-fit: contain;
+}
+.photo-caption {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.8rem;
+}
+.detail-content h1 {
+  margin: 14px 0 20px;
+}
+.detail-metadata {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  border-block: 1px solid var(--line);
+  padding-block: 20px;
+}
+.detail-metadata > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  font-weight: 670;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.detail-metadata svg {
+  color: var(--accent-text);
+}
+.detail-metadata small {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+.detail-content h2 {
+  margin-top: 22px;
+  font-size: 1.48rem;
+}
+.description {
+  white-space: pre-wrap;
+  margin: 9px 0 20px;
+}
+.claim-area {
+  padding: 22px;
+}
+.claim-area p {
+  font-size: 0.9rem;
+  margin: 9px 0 15px;
+}
+.claim-result {
+  justify-content: space-between;
+}
+.safety-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 0.8rem;
+  margin-top: 13px;
+}
+.safety-note svg {
+  color: var(--accent-text);
+}
+.dashboard {
+  max-width: 950px;
+}
+.dashboard-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  padding: 24px 0;
+  border-block: 1px solid var(--line);
+  margin-bottom: 26px;
+  gap: 12px;
+}
+.dashboard-stats div {
+  display: grid;
+  gap: 6px;
+  justify-items: start;
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+}
+.dashboard-stats div:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+.dashboard-stats svg {
+  color: var(--accent-text);
+}
+.dashboard-stats strong {
+  font:
+    660 2.3rem/1.2 "Outfit Variable",
+    sans-serif;
+}
+.dashboard-stats span {
+  font-size: 0.82rem;
+  color: var(--muted);
+  font-weight: 650;
+}
+.dashboard-tabs {
+  margin-bottom: 20px;
+}
+.report-list {
+  display: grid;
+  gap: 15px;
+}
+.report-record {
+  padding: 22px;
+}
+.record-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.record-image {
+  width: 110px;
+  aspect-ratio: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--soft);
+  flex: none;
+}
+.record-summary {
+  min-width: 0;
+}
+.record-summary h3 {
+  margin: 9px 0 6px;
+}
+.record-summary h3 a {
+  color: var(--ink);
+}
+.record-summary h3 a:hover {
+  color: var(--accent-text);
+}
+.record-summary p {
+  font-size: 0.82rem;
+}
+.received {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 15px;
+}
+.received > p {
+  font-size: 0.85rem;
+  margin-top: 4px;
+}
+.request {
+  border-radius: 12px;
+  padding: 17px;
+  background: var(--soft);
+  margin-top: 12px;
+}
+.request .badge {
+  background: var(--surface);
+}
+.request .pending {
+  background: var(--warn-bg);
+}
+.request .rejected {
+  background: var(--error-bg);
+}
+.request-heading {
+  justify-content: space-between;
+}
+.request p {
+  font-size: 0.88rem;
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+.request p:last-child {
+  margin-bottom: 0;
+}
+.request .success {
+  padding: 10px 0 0;
+  border-top: 1px solid var(--line);
+}
+.report-record > button {
+  margin-top: 15px;
+}
+.profile {
+  max-width: 570px;
+}
+.profile-header {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 25px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+}
+.avatar {
+  width: 62px;
+  height: 62px;
+  border-radius: 15px;
+  background: var(--soft);
+  display: grid;
+  place-items: center;
+  color: var(--accent-text);
+  font-size: 2rem;
+  font-weight: 800;
+  flex: none;
+}
+.profile-header h2 {
+  font-size: 1.5rem;
+}
+.profile-header > svg {
+  color: var(--accent-text);
+  margin-left: auto;
+}

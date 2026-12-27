@@ -1,0 +1,152 @@
+/* Shared motion: brief feedback, never blocking forms or navigation. */
+@keyframes rise-in {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pop-in {
+  from { opacity: 0; transform: scale(.65); }
+  65% { opacity: 1; transform: scale(1.1); }
+  to { opacity: 1; transform: scale(1); }
+}
+.button svg {
+  transition: transform .2s ease;
+}
+.button:hover svg:last-child {
+  transform: translateX(3px);
+}
+.field input,
+.field select,
+.field textarea,
+.type-option,
+.upload-box {
+  transition: border-color .2s, background-color .2s, box-shadow .2s;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--accent-text);
+  box-shadow: 0 0 0 3px var(--soft);
+}
+.field-error {
+  animation: rise-in .22s both;
+}
+.type-option.selected > svg,
+.upload-preview,
+.success > svg,
+.theme-button > svg {
+  animation: pop-in .35s both;
+}
+.upload-box:hover {
+  border-color: var(--accent-text);
+}
+.type-option:hover {
+  border-color: var(--accent);
+}
+.hero-label,
+.hero h1,
+.hero p {
+  animation: rise-in .55s backwards;
+}
+.hero h1 { animation-delay: .12s; }
+.hero p { animation-delay: .22s; }
+.community-strip > div,
+.dashboard-stats > div {
+  animation: rise-in .45s backwards;
+}
+.community-strip > div:nth-child(2),
+.dashboard-stats > div:nth-child(2) { animation-delay: .1s; }
+.community-strip > div:nth-child(3),
+.dashboard-stats > div:nth-child(3) { animation-delay: .2s; }
+.stat-number,
+.dashboard-stats strong,
+.badge.status-change,
+.counter {
+  animation: pop-in .32s both;
+}
+.claim-progress {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 14px 0 17px;
+  padding: 0;
+}
+.claim-step {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: .76rem;
+  text-align: center;
+}
+.claim-step:not(:first-child)::before {
+  content: "";
+  position: absolute;
+  height: 2px;
+  top: 15px;
+  right: 50%;
+  width: 100%;
+  background: var(--field);
+  transition: background .3s;
+}
+.claim-step.done::before,
+.claim-step.current::before {
+  background: var(--accent-text);
+}
+.claim-step-icon {
+  position: relative;
+  z-index: 1;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--field);
+  border-radius: 50%;
+  background: var(--surface);
+}
+.claim-step.done .claim-step-icon,
+.claim-step.current .claim-step-icon {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.claim-step.current {
+  color: var(--accent-text);
+  font-weight: 750;
+}
+.claim-step.current .claim-step-icon {
+  animation: pop-in .45s both;
+}
+.claim-step.rejected .claim-step-icon {
+  background: var(--error-bg);
+  color: var(--error);
+  border-color: var(--error);
+}
+.claim-step.rejected { color: var(--error); }
+.report-record,
+.request,
+.profile-header {
+  animation: rise-in .35s backwards;
+}
+.success > svg {
+  margin-right: 5px;
+}
+.how-it-works.revealed .steps > div {
+  animation: rise-in .55s backwards;
+}
+.how-it-works.revealed .steps > div:nth-child(2) {
+  animation-delay: .13s;
+}
+.how-it-works.revealed .steps > div:nth-child(3) {
+  animation-delay: .26s;
+}
+.step-icon,
+.card-arrow {
+  transition: transform .25s ease;
+}
+.steps > div:hover .step-icon {
+  transform: rotate(-8deg) scale(1.08);
+}
+.item-card:hover .card-arrow {
+  transform: translate(3px, -3px);
+}

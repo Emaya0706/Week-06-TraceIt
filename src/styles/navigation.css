@@ -1,0 +1,102 @@
+/* Navigation */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  display: flex;
+  align-items: center;
+  min-height: 76px;
+  gap: clamp(25px, 5vw, 75px);
+}
+.brand {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  color: var(--ink);
+}
+.brand-symbol {
+  background: var(--accent);
+  color: var(--on-accent);
+  display: grid;
+  place-items: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 10px;
+}
+.wordmark {
+  font-size: 1.94rem;
+  line-height: 1;
+  letter-spacing: -0.065em;
+  font-weight: 730;
+  color: var(--ink);
+}
+.wordmark span {
+  color: var(--accent-text);
+}
+.nav-links {
+  display: flex;
+  gap: 30px;
+  align-items: stretch;
+  align-self: stretch;
+}
+.nav-links a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--muted);
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+.nav-links a.active {
+  color: var(--accent-text);
+}
+.nav-links a.active::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  content: "";
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: var(--accent);
+}
+.nav-actions,
+.account-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.nav-actions {
+  margin-left: auto;
+}
+.login-link {
+  white-space: nowrap;
+  font-size: 0.88rem;
+  color: var(--ink);
+}
+.counter {
+  font-size: 0.7rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  padding: 2px 7px;
+  border-radius: 12px;
+}
+.footer {
+  margin-top: 50px;
+  border-top: 1px solid var(--line);
+  padding: 28px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.footer .wordmark {
+  font-size: 1.5rem;
+}

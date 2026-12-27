@@ -1,0 +1,9 @@
+/* Each stylesheet belongs to one part of the application. */
+@import "./styles/base.css";
+@import "./styles/navigation.css";
+@import "./styles/discover.css";
+@import "./styles/forms.css";
+@import "./styles/reports.css";
+@import "./styles/auth.css";
+@import "./styles/motion.css";
+@import "./styles/responsive.css";
