@@ -186,7 +186,7 @@ export default function ReportItem() {
             <li>Avoid sharing passwords, ID numbers or banking details.</li>
             <li>Arrange handovers in a safe public place.</li>
           </ul>
-          <img src="/images/wallet.webp" alt="A leather wallet" />
+          <img src={import.meta.env.BASE_URL + "images/wallet.webp"} alt="A leather wallet" />
         </aside>
       </div>
     </div>

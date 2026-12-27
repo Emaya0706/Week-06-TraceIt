@@ -38,7 +38,7 @@ function App() {
 
   return (
     <>
-      <a className="skip-link" href="#main">
+      <a className="skip-link" href="#main" onClick={(event) => { event.preventDefault(); document.getElementById("main")?.focus(); }}>
         Skip to content
       </a>
       <Navbar dark={dark} toggleTheme={() => setDark((value) => !value)} />
@@ -47,7 +47,7 @@ function App() {
           Browser storage is full or disabled. Changes may be lost on refresh.
         </p>
       )}
-      <main id="main" className="app-main" key={pathname}>
+      <main id="main" tabIndex={-1} className="app-main" key={pathname}>
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/login" element={<Login />} />

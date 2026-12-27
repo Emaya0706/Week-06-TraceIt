@@ -6,7 +6,7 @@ function StoryCard({ type, location }) {
   return (
     <div className={"story-card story-" + type.toLowerCase()}>
       <span className="story-type">{type} report</span>
-      <img src="/images/wallet.webp" alt="" />
+      <img src={import.meta.env.BASE_URL + "images/wallet.webp"} alt="" />
       <strong>Leather wallet</strong>
       <small><MapPin size={13} /> {location}</small>
     </div>

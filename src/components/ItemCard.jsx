@@ -8,7 +8,7 @@ export function Badge({ text }) {
 
 export function ItemPhoto({ item }) {
   const name = item.image || categoryImages[item.category] || "notebook";
-  const src = item.photo || "/images/" + name + ".webp";
+  const src = item.photo || import.meta.env.BASE_URL + "images/" + name + ".webp";
   return (
     <img
       className="item-photo"

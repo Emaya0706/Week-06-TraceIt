@@ -77,7 +77,7 @@ function Home() {
         </div>
         <div className="hero-photo">
           <img
-            src="/images/hero.webp"
+            src={import.meta.env.BASE_URL + "images/hero.webp"}
             alt="A woman returning a lost wallet to a smiling man at a railway station"
             fetchPriority="high"
           />
@@ -96,7 +96,7 @@ function Home() {
           <span className="stat-number" key={reunited}>{reunited}</span>
           <span>Resolved reports</span>
         </div>
-        <a href="#discover" className="browse-link">
+        <a href="#discover" onClick={(event) => { event.preventDefault(); document.getElementById("discover")?.scrollIntoView({ behavior: "smooth" }); }} className="browse-link">
           Explore reports <ArrowDown size={18} />
         </a>
       </div>
